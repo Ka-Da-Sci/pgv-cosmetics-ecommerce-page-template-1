@@ -1,0 +1,621 @@
+.buy-hero {
+    padding: 2rem 0;
+}
+
+.buy-hero .main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    min-height: 77dvh;
+}
+
+.buy-hero .main .lay1 {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.product-image {
+    width: 20%;
+    background-color: #f5f5f5;
+}
+
+.lay1 .deets #product-name {
+    font-size: 1.5rem;
+}
+
+.lay1 .deets .seller {
+    font-size: .7rem;
+    margin-bottom: .5rem;
+}
+
+.lay1 .deets span {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+
+.lay1 .deets span img{
+    width: 20%;
+}
+
+
+.lay1 .deets span p{
+    font-size: .7rem;
+}
+
+.specs {
+    display: flex;
+    gap: 1rem;
+}
+
+.colors,
+.sizes {
+    display: flex;
+    align-items: center;
+    gap: .2rem;
+}
+
+.colors p,
+.sizes p {
+    font-size: .7rem;
+}
+
+label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.radio-color+.color,
+.radio-size+.size {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 50%;
+    transition: border-color 0.3s;
+    font-size: .5rem;
+    font-family: 'Kumbh Sans';
+}
+
+.radio-color:checked+.color,
+.radio-size:checked+.size {
+    border-color: #000;
+}
+
+.color {
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.black {
+    background-color: black;
+}
+
+.white {
+    background-color: white;
+}
+
+.size {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    background-color: #f9f9f9;
+    transition: background-color 0.3s;
+}
+
+.radio-size:checked+.size {
+    background-color: #ddd;
+}
+
+.lay2{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.lay2 .reverse {
+    transform: scaleX(-1);
+}
+
+.lay2 .totalling .price{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: .5rem;
+}
+
+.lay2 .totalling .quantity-selector{
+    border: solid 1px #000;
+    padding: .2rem .5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .5rem;
+    border-radius: 3rem;
+    margin-bottom: .5rem;
+    width: 5rem;
+    height: 2rem;
+}
+
+.lay2 .totalling .quantity-selector button{
+    background-color: #000;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 0;
+}
+.lay2 .totalling .quantity-selector button img{
+    width: 50%;
+}
+.lay2 .totalling .quantity-selector input{
+    appearance: none;
+    border: none;
+    outline: none;
+    text-align: center;
+    width: 1rem;
+}
+
+.lay2 .totalling .buttons{
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+}
+.lay2 .totalling .checkout-btn{
+    text-align: center;
+    background-color: #000;
+    border: solid 1px #000;
+    color: white;
+    width: 100%;
+    padding: .8rem 1rem;
+    border-radius: 2rem;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+.lay2 .totalling .checkout-btn:hover{
+    background-color: transparent;
+    color: #000;
+}
+.lay2 .totalling .add-to-cart{
+    text-align: center;
+    background-color: #fff;
+    border: solid 1px #000;
+    color: #000;
+    width: 100%;
+    padding: .5rem 1rem;
+    border-radius: 2rem;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lay2 .totalling .add-to-cart img{
+    width: 1rem;
+}
+
+
+
+@media (max-width: 767px) {
+    .buy-hero {
+        padding: 2rem 0;
+    }
+    
+    .buy-hero .main {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .buy-hero .main .lay1 {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+    
+    .product-image {
+        width: 20%;
+        background-color: #f5f5f5;
+    }
+    
+    .lay1 .deets #product-name {
+        font-size: 1.2rem;
+    }
+    
+    .lay1 .deets .seller {
+        font-size: .7rem;
+        margin-bottom: .5rem;
+    }
+    
+    .lay1 .deets span {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .lay1 .deets span img{
+        width: 20%;
+    }
+    
+    
+    .lay1 .deets span p{
+        font-size: .7rem;
+    }
+    
+    .specs {
+        display: flex;
+        gap: 1rem;
+    }
+    
+    .colors,
+    .sizes {
+        display: flex;
+        align-items: center;
+        gap: .2rem;
+    }
+    
+    .colors p,
+    .sizes p {
+        font-size: .7rem;
+    }
+    
+    label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+    }
+    
+    input[type="radio"] {
+        display: none;
+    }
+    
+    .radio-color+.color,
+    .radio-size+.size {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 1rem;
+        height: 1rem;
+        border: 2px solid #ddd;
+        border-radius: 50%;
+        transition: border-color 0.3s;
+        font-size: .5rem;
+        font-family: 'Kumbh Sans';
+    }
+    
+    .radio-color:checked+.color,
+    .radio-size:checked+.size {
+        border-color: #000;
+    }
+    
+    .color {
+        width: 1rem;
+        height: 1rem;
+        border-radius: 50%;
+    }
+    
+    .blue {
+        background-color: blue;
+    }
+    
+    .black {
+        background-color: black;
+    }
+    
+    .white {
+        background-color: white;
+    }
+    
+    .size {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        font-weight: bold;
+        color: #333;
+        background-color: #f9f9f9;
+        transition: background-color 0.3s;
+    }
+    
+    .radio-size:checked+.size {
+        background-color: #ddd;
+    }
+    
+    .lay2{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+    }
+    
+    .lay2 .reverse {
+        transform: scaleX(-1);
+    }
+    
+    .lay2 .totalling .price{
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin-bottom: .5rem;
+    }
+    
+    .lay2 .totalling .quantity-selector{
+        border: solid 1px #000;
+        padding: .5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: .5rem;
+        border-radius: 3rem;
+        margin-bottom: .5rem;
+    }
+    
+    .lay2 .totalling .quantity-selector button{
+        background-color: #000;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 1.2rem;
+        height: 1.2rem;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+    .lay2 .totalling .quantity-selector button img{
+        width: 50%;
+    }
+    .lay2 .totalling .quantity-selector input{
+        appearance: none;
+        border: none;
+        outline: none;
+        text-align: center;
+        width: 1rem;
+    }
+    .lay2 .totalling .checkout-btn{
+        text-align: center;
+        background-color: #000;
+        color: white;
+        width: 100%;
+        padding: .5rem 1rem;
+        border: none;
+        border-radius: 2rem;
+        transition: all 0.3s ease-in-out;
+        cursor: pointer;
+        font-size: .7rem;
+    }
+    .lay2 .totalling .checkout-btn:hover{
+        border: solid 1px #000;
+        background-color: transparent;
+        color: #000;
+    }
+}
+
+@media (max-width: 576px) {
+    .buy-hero {
+        padding: 2rem 0;
+    }
+    
+    .buy-hero .main {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .buy-hero .main .lay1 {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 2rem;
+    }
+    
+    .product-image {
+        width: 100%;
+        background-color: #f5f5f5;
+    }
+    
+    .lay1 .deets #product-name {
+        font-size: 1.2rem;
+    }
+    
+    .lay1 .deets .seller {
+        font-size: .7rem;
+        margin-bottom: .5rem;
+    }
+    
+    .lay1 .deets span {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .lay1 .deets span img{
+        width: 20%;
+    }
+    
+    
+    .lay1 .deets span p{
+        font-size: .7rem;
+    }
+    
+    .specs {
+        display: flex;
+        gap: 1rem;
+    }
+    
+    .colors,
+    .sizes {
+        display: flex;
+        align-items: center;
+        gap: .2rem;
+    }
+    
+    .colors p,
+    .sizes p {
+        font-size: .7rem;
+    }
+    
+    label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+    }
+    
+    input[type="radio"] {
+        display: none;
+    }
+    
+    .radio-color+.color,
+    .radio-size+.size {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 1rem;
+        height: 1rem;
+        border: 2px solid #ddd;
+        border-radius: 50%;
+        transition: border-color 0.3s;
+        font-size: .5rem;
+        font-family: 'Kumbh Sans';
+    }
+    
+    .radio-color:checked+.color,
+    .radio-size:checked+.size {
+        border-color: #000;
+    }
+    
+    .color {
+        width: 1rem;
+        height: 1rem;
+        border-radius: 50%;
+    }
+    
+    .blue {
+        background-color: blue;
+    }
+    
+    .black {
+        background-color: black;
+    }
+    
+    .white {
+        background-color: white;
+    }
+    
+    .size {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 14px;
+        font-weight: bold;
+        color: #333;
+        background-color: #f9f9f9;
+        transition: background-color 0.3s;
+    }
+    
+    .radio-size:checked+.size {
+        background-color: #ddd;
+    }
+    
+    .lay2{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        width: 100%;
+    }
+    
+    .lay2 .reverse {
+        transform: scaleX(-1);
+        display: none;
+    }
+    .lay2 .totalling{
+        width: 100%;
+    }
+    .lay2 .totalling .price{
+        font-size: 1.2rem;
+        font-weight: 700;
+        margin-bottom: .5rem;
+    }
+    
+    .lay2 .totalling .quantity-selector{
+        border: solid 1px #000;
+        padding: .5rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: .5rem;
+        border-radius: 3rem;
+        margin-bottom: .5rem;
+    }
+    
+    .lay2 .totalling .quantity-selector button{
+        background-color: #000;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 1.2rem;
+        height: 1.2rem;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+    .lay2 .totalling .quantity-selector button img{
+        width: 50%;
+    }
+    .lay2 .totalling .quantity-selector input{
+        appearance: none;
+        border: none;
+        outline: none;
+        text-align: center;
+        width: 1rem;
+    }
+    .lay2 .totalling .checkout-btn{
+        text-align: center;
+        background-color: #000;
+        color: white;
+        width: 100%;
+        padding: .5rem 1rem;
+        border: none;
+        border-radius: 2rem;
+        transition: all 0.3s ease-in-out;
+        cursor: pointer;
+        font-size: .7rem;
+    }
+    .lay2 .totalling .checkout-btn:hover{
+        border: solid 1px #000;
+        background-color: transparent;
+        color: #000;
+    }
+}

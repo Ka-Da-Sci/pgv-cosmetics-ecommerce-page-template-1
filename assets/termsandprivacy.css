@@ -1,0 +1,251 @@
+/*Privacy*/
+.privacy {
+    width: min(90ch, 100% - 4rem);
+    margin-inline: auto;
+    margin-bottom: 2rem;
+    padding: 2rem 0;
+}
+
+.privacy h1,
+.privacy h3,
+.privacy p,
+.privacy li {
+    color: #000;
+}
+
+.privacy ul {
+    margin-bottom: 5px;
+}
+
+.privacy h1,
+.privacy h3 {
+    color: #0061A2;
+}
+
+.privacy h1 {
+    margin-bottom: 1rem;
+    font-size: 40px;
+}
+
+.privacy h3 {
+    font-size: 20px;
+    margin-bottom: .5rem;
+}
+
+.privacy .sub {
+    margin-bottom: 1rem;
+}
+
+/*terms*/
+
+.terms {
+    width: min(90ch, 100% - 4rem);
+    margin-inline: auto;
+    margin-bottom: 2rem;
+    padding: 2rem 0;
+}
+
+
+.terms h1,
+.terms h3,
+.terms p {
+    color: #000;
+}
+
+.terms h1,
+.terms h3 {
+    color: #0061A2;
+}
+
+.terms h1 {
+    margin-bottom: 1rem;
+    font-size: 40px;
+}
+
+.terms h3 {
+    font-size: 20px;
+    margin-bottom: .5rem;
+}
+
+.terms .sub {
+    margin-bottom: 1rem;
+}
+
+
+
+@media (max-width:991px) {
+    /*Privacy*/
+
+    .privacy {
+        width: min(90ch, 100% - 4rem);
+        margin-inline: auto;
+    }
+
+    .privacy .content {
+        width: 80%;
+    }
+
+    .privacy h1,
+    .privacy h3,
+    .privacy p .privacy li {
+        color: #000;
+    }
+
+    .privacy h1,
+    .privacy h3 {
+        color: #0061A2;
+    }
+
+    .privacy h1 {
+        margin-bottom: 1rem;
+        font-size: 36px;
+    }
+
+    .privacy h3 {
+        font-size: 18px;
+        margin-bottom: .5rem;
+    }
+
+    .privacy p {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .privacy li {
+        font-size: 14px;
+    }
+
+    .privacy .sub {
+        margin-bottom: 1rem;
+    }
+
+    /*terms*/
+
+    .terms {
+        width: min(90ch, 100% - 4rem);
+        margin-inline: auto;
+    }
+
+    .terms .content {
+        width: 80%;
+    }
+
+    .terms h1,
+    .terms h3,
+    .terms p {
+        color: #000;
+    }
+
+    .terms h1,
+    .terms h3 {
+        color: #0061A2;
+    }
+
+    .terms h1 {
+        margin-bottom: 1rem;
+        font-size: 40px;
+    }
+
+    .terms h3 {
+        font-size: 20px;
+        margin-bottom: .5rem;
+    }
+
+    .terms p {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .terms .sub {
+        margin-bottom: 1rem;
+    }
+}
+
+
+@media (max-width:767px) {
+    /*Privacy*/
+
+    .privacy {
+        width: min(90ch, 100% - 4rem);
+        margin-inline: auto;
+    }
+
+    .privacy .content {
+        width: 100%;
+    }
+
+    .privacy h1,
+    .privacy h3,
+    .privacy p .privacy li {
+        color: #000;
+    }
+
+    .privacy h1,
+    .privacy h3 {
+        color: #0061A2;
+    }
+
+    .privacy h1 {
+        margin-bottom: 1rem;
+        font-size: 30px;
+    }
+
+    .privacy h3 {
+        font-size: 15px;
+        margin-bottom: .5rem;
+    }
+
+    .privacy p {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .privacy li {
+        font-size: 12px;
+    }
+
+    .privacy .sub {
+        margin-bottom: 1rem;
+    }
+
+    /*terms*/
+
+    .terms {
+        width: min(90ch, 100% - 4rem);
+        margin-inline: auto;
+    }
+
+    .terms .content {
+        width: 100%;
+    }
+
+    .terms h1,
+    .terms h3,
+    .terms p {
+        color: #000;
+    }
+
+    .terms h1,
+    .terms h3 {
+        color: #0061A2;
+    }
+
+    .terms h1 {
+        margin-bottom: 1rem;
+        font-size: 30px;
+    }
+
+    .terms h3 {
+        font-size: 15px;
+        margin-bottom: .5rem;
+    }
+
+    .terms p {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .terms .sub {
+        margin-bottom: 1rem;
+    }
+}

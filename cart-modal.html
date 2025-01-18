@@ -1,0 +1,254 @@
+<div id="modal">
+    <section id="checkout-modal" class="checkout-modal">
+        <div class="modal-content-wrapper">
+            <img src="./assets/img/close-circle-svgrepo-com (1).png" alt="" class="close-modal" id="close-modal">
+            <form class="modal-content">
+                <div class="product-details">
+                    <div class="cart">
+                        <div class="heading">
+                            <h2>Cart Details</h2>
+                            <span class="empty-cart" id="empty-cart">
+                                <img src="./assets/img/ci_trash-empty.png" alt="">
+                                <p>Empty Cart</p>
+                            </span>
+                        </div>
+                        <ul class="cart-items" id="cart"></ul>
+                    </div>
+                    <div class="details">
+                        <h6>Payment details</h6>
+                        <div class="subtotal">
+                            <p>Order</p>
+                            <p id="subtotal-price" class="bold"></p>
+                        </div>
+                        <div class="delivery">
+                            <p>Delivery Fee</p>
+                            <p id="delivery-fee" class="bold">$5</p>
+                        </div>
+                        <div class="total">
+                            <p>Total</p>
+                            <p id="total-price" class="bold"></p>
+                        </div>
+                    </div>
+                    <div class="coupon">
+                        <p>Do you have a coupon code?</p>
+                        <div class="add-code">
+                            <input type="text" id="coupon-code" class="coupon-code" placeholder="Discount code">
+                            <span class="apply-discount" id="apply-discount">Apply</span>
+                        </div>
+                    </div>
+        
+                    <a href="./index.html#shopNow" class="back" id="back">
+                        Continue Shopping
+                    </a>
+                </div>
+        
+                <div class="payment-info">
+                    <div class="name-email">
+                        <h3>Payment Information</h3>
+                        <div class="name-inputs">
+                            <input type="text" class="firstname" placeholder="First name" required>
+                            <input type="text" class="lastname" placeholder="Last name" required>
+                        </div>
+                        <input type="email" name="email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="payment-method">
+                        <h3>Payment Method</h3>
+                        <span class="select-processor">
+                            <div class="select">
+                                <label for="paypal">
+                                    <input type="radio" name="payment-processor" id="paypal" required>
+                                    <img src="./assets/img/paypal.png" alt="PayPal">
+                                </label>
+                            </div>
+                            <div class="select">
+                                <label for="stripe">
+                                    <input type="radio" name="payment-processor" id="stripe" required>
+                                    <img src="./assets/img/stripe.png" alt="Stripe">
+                                </label>
+                            </div>
+                            <div class="select">
+                                <label for="paystack">
+                                    <input type="radio" name="payment-processor" id="paystack" required>
+                                    <img src="./assets/img/paystack.png" alt="Paystack">
+                                </label>
+                            </div>
+                            <div class="select">
+                                <label for="flutterwave">
+                                    <input type="radio" name="payment-processor" id="flutterwave" required>
+                                    <img src="./assets/img/flutterwave.png" alt="Flutterwave">
+                                </label>
+                            </div>
+                            <div class="select">
+                                <label for="razorpay">
+                                    <input type="radio" name="payment-processor" id="razorpay" required>
+                                    <img src="./assets/img/razorpay.png" alt="Razorpay">
+                                </label>
+                            </div>
+                            <!-- <span class="top">
+                            </span>
+                            <span class="bottom">
+                            </span> -->
+                        </span>
+                    </div>
+                    <div class="shipping-info">
+                        <h3>Shipping Information</h3>
+                        <textarea name="address" id="address" class="addy" placeholder="Address" required></textarea>
+                        <div class="container">
+                            <div class="select">
+                                <select name="" id="country" required>
+                                    <option value="" selected disabled>Country</option>
+                                </select>
+                            </div>
+                            <div class="select">
+                                <select name="" id="region" required>
+                                    <option value="" selected disabled>Region / State</option>
+                                </select>
+                            </div>
+                            <div class="select">
+                                <select name="" id="city" required>
+                                    <option value="" selected disabled>City</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button id="pay-now">Pay Now</button>
+                        <div class="policy">
+                            <p class="text">By checking out you agree with our <a href="./terms.html">Terms of Service</a>
+                                and confirm that you have read our
+                                <a href="privacy.html">Privacy Policy</a>. You can cancel recurring payment at any time
+                            </p>
+                            <div class="assurances">
+                                <span>
+                                    <img src="./assets/img/moneyback.png" alt="">
+                                    <p>30-Days Money Back Guarantee</p>
+                                </span>
+                                <span>
+                                    <img src="./assets/img/encrypted.png" alt="">
+                                    <p>Encrypted And Secured Payment</p>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        
+                <div class="cart-empty-state">
+                    <img src="./assets/img/emptycart.png" alt="">
+                    <p>Your cart is empty</p>
+                    <a href="./index.html#shopNow" class="empty-cart-continue-shopping">
+                      Continue shopping
+                    </a>
+                </div>
+            </form>
+        </div>
+    </section>
+    
+    <section id="orderPlacedSection">
+        <div id="orderPlacedModal" class="modal">
+            <div class="modal-content2">
+                <img src="./assets/img/close-svgrepo-com.png" class="close" id="closeOrderPlaced" alt=""><br>
+                <div class="inner">
+                    <img class="confetti" src="./assets/img/confetti.png" alt="">
+                    <h2>Your Order has been placed Successfully</h2>
+                    <p>Contact Vendor to negotiate delivery options.</p>
+                    <button id="contactVendorBtn">Contact Vendor</button>
+                    <button class="alt" id="viewReceiptBtn">View Receipt</button>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+    
+    <section id="contactVendorSection">
+        <div id="contactVendorModal" class="modal">
+            <div class="modal-content2">
+                <div class="modal-header">
+                    <h2>Vendor Contact Information</h2>
+                    <img class="close" id="closeContactVendor" src="./assets/img/close-svgrepo-com.png" alt="">
+                </div>
+                <div class="modal-body">
+                    <ul>
+                        <li>
+                            <a href=""><img src="./assets/img/phone-svgrepo-com.png" alt=""><span>+44-707-334-91</span></a>
+                        </li>
+                        <li>
+                            <a href=""> <img src="./assets/img/gmail-svgrepo-com.png" alt=""><span>theluxe@gmail.com</span></a>
+                        </li>
+                        <li>
+                            <a href=""><img src="./assets/img/location-pin-svgrepo-com.png" alt=""><span>Block 8/9 White Heart
+                                    Lane, London Uk</span></a>
+                        </li>
+                        <li>
+                            <a href=""><img src="./assets/img/whatsapp-color-svgrepo-com (1).png"
+                                    alt=""><span>Whatsapp</span></a>
+                        </li>
+                        <li>
+                            <a href=""><img src="./assets/img/instagram-1-svgrepo-com.png" alt=""><span>Instagram</span></a>
+                        </li>
+                        <li>
+                            <a href=""><img src="./assets/img/ri--twitter-x-fill (1).png" alt=""><span>Twitter</span></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+     
+    <section id="viewReceiptSection">
+        <div id="viewReceiptModal" class="modal">
+            <div class="modal-content2">
+                <img class="close" id="closeViewReceipt" src="./assets/img/close-svgrepo-com.png" alt="">
+                <div class="header">
+                    <svg viewBox="0 0 50 49" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M25.2727 2.31152L31.3604 6.53486L38.8956 6.52122L41.2105 13.3411L47.315 17.5424L44.9729 24.3538L47.315 31.1652L41.2105 35.3664L38.8956 42.1863L31.3604 42.1727L25.2727 46.396L19.1851 42.1727L11.6499 42.1863L9.33499 35.3664L3.23047 31.1652L5.57262 24.3538L3.23047 17.5424L9.33499 13.3411L11.6499 6.52122L19.1851 6.53486L25.2727 2.31152Z"
+                            fill="#4EBA6F" stroke="white" stroke-width="4.63532" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M17.1602 24.3533L22.9543 29.8639L34.5426 18.8428" stroke="white" stroke-width="4.63532"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <h2>Payment Successful!</h2>
+                </div>
+                <hr>
+                <div class="details">
+                    <div>
+                        <p class="key">Reference Number</p>
+                        <p class="value">004561984411</p>
+                    </div>
+                    <div>
+                        <p class="key">Date</p>
+                        <p class="value">April 24, 2024</p>
+                    </div>
+                    <div>
+                        <p class="key">Time</p>
+                        <p class="value">09:32 PM</p>
+                    </div>
+                    <div>
+                        <p class="key">Payment Method</p>
+                        <p class="value">Debit Card</p>
+                    </div>
+                    <div>
+                        <p class="key">Amount</p>
+                        <p id="receiptTotalPrice" class="value"></p>
+                    </div>
+                </div>
+                <hr>
+                <div class="last">
+                    <button class="alt"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                            viewBox="0 0 16 16">
+                            <path fill="currentColor"
+                                d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z" />
+                            <path fill="currentColor"
+                                d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06z" />
+                        </svg><span>Download as PDF</span></button>
+                    <button class="alt"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                            viewBox="0 0 16 16">
+                            <path fill="currentColor"
+                                d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z" />
+                            <path fill="currentColor"
+                                d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06z" />
+                        </svg><span>Download as Image</span></button>
+                    <img src="./assets/img/pngtree-barcode-vector.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+</div>

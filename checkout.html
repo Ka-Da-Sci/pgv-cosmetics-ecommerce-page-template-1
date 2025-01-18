@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop</title>
+    <link
+      rel="icon"
+      href="./assets/images/logo-without-name.svg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./assets/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Kumbh+Sans:wght@100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Mukta:wght@200;300;400;500;600;700;800&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style></style>
+  <body>
+    <section id="header">
+      <div class="header">
+        <a href="./index.html" class="logo">
+          <img src="./assets/images/logo-with-name.svg" alt="logo"/>
+        </a>
+        <nav>
+          <ul class="nav-ul">
+            <li><a class="active" href="./index.html">Home</a></li>
+            <li><a href="./index.html#shop-now">Products</a></li>
+            <li><a href="./contact-us.html">Contact Us</a></li>
+            <li></li>
+          </ul>
+          <div class="site-btn">
+            <a href="./index.html">Shop Now</a>
+          </div>
+        </nav>
+        <div class="mobile-menu-toggle">
+          <img
+            class="icon-menu"
+            src="./assets/images/icon-menu.svg"
+            alt="icon-menu"
+          />
+          <img
+            class="icon-close-menu"
+            src="./assets/images/icon-close-menu.svg"
+            alt="icon-close-menu"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="checkout">
+      <div class="checkout">
+        <form class="billing-info" id="billing-info">
+          <h1 id="billing-title-txt">Billing Information</h1>
+          <label id="flabel" for="fname">First Name</label>
+          <input
+            oninput="detectKeyDown(event)"
+            type="text"
+            id="fname"
+            name="fname"
+            placeholder=""
+          />
+
+          <label id="llabel" for="lname">Last Name</label>
+          <input
+            oninput="detectKeyDown(event)"
+            type="text"
+            id="lname"
+            name="lname"
+            placeholder=""
+            required
+          />
+
+          <label id="company-label" for="cname"
+            >Company Name <span>(Optional)</span></label
+          >
+          <input
+            oninput="detectKeyDown(event)"
+            type="text"
+            id="cname"
+            name="cname"
+            placeholder=""
+          />
+
+          <label id="address-label" for="address">Address</label>
+          <textarea
+            oninput="detectKeyDown(event)"
+            id="address"
+            name="address"
+            placeholder=""
+            autocomplete="address"
+            required
+          ></textarea>
+
+          <label id="country-label" for="country">Country</label>
+          <select
+            oninput="detectKeyDown(event)"
+            id="country"
+            name="country"
+            autocomplete="country"
+            required
+          >
+            <option value="">Select Country</option>
+          </select>
+
+          <label id="region-label" for="region">Region/State</label>
+          <select
+            oninput="detectKeyDown(event)"
+            id="region"
+            name="region"
+            autocomplete="region"
+            required
+            disabled
+          >
+            <option value="">Select State/Region</option>
+          </select>
+
+          <label id="city-label" for="city">City</label>
+          <select
+            oninput="detectKeyDown(event)"
+            id="city"
+            name="city"
+            required
+            disabled
+          >
+            <option value="">Select City</option>
+          </select>
+
+          <label id="email-label" for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder=""
+            autocomplete="email"
+            oninput="detectKeyDown(event)"
+            required
+          />
+
+          <label id="phone-label" for="phone">Phone Number</label>
+          <input
+            onclick="detectKeyDown(event)"
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder=""
+            autocomplete="phone"
+            oninput="validatePhoneInput(event)"
+            required
+          />
+
+          <label id="notes-label" for="notes"
+            >Order Notes <span>(Optional)</span></label
+          >
+          <textarea
+            id="notes"
+            name="notes"
+            rows="2"
+            oninput="detectKeyDown(event)"
+            placeholder="Notes about your order, e.g special notes for delivery"
+            autocomplete="notes"
+          ></textarea>
+        </form>
+
+        <div class="checkout-box">
+          <div class="checkout-box2l">
+            <div class="order-item-ph">
+              <img src="./assets/images/shop-image 33.png" alt="product photo" />
+            </div>
+
+            <div class="order-item">
+              <div class="txt">
+                <h1>Glossy Glamour</h1>
+                <p>Women's Collection</p>
+              </div>
+              <div class="order-item-info">
+                <h1>$<span id="current-price">1500</span> <span id="old-price">$1700</span></h1>
+                <div class="order-item-size">
+                  <button class="xx-large itemsize active">XXL</button>
+                  <button class="x-large itemsize">XL</button>
+                  <button class="large itemsize">L</button>
+                </div>
+                <div class="item-counter">
+                  <button id="minus">-</button>
+                  <span id="digit">1</span>
+                  <button id="plus">+</button>
+                </div>
+                <a href="./checkout.html">Refresh Checkout</a>
+              </div>
+            </div>
+
+            <div class="calc">
+              <p class="co-first">Subtotal <span>(2 items)</span></p>
+              <p class="co-third">Delivery Fee</p>
+              <p class="co-fifth">Total</p>
+            </div>
+
+            <div class="calc">
+              <p class="co-second"> <span id="currency-symbol">$</span><span id="gross-total-cost"></span></p>
+              <p class="co-fourth" id="delivery-fee">Free</p>
+              <p class="co-sixth"> <span id="currency-symbol">$</span><span id="net-total-cost"></span></p>
+            </div>
+          </div>
+
+          <div class="payment-section" id="payment">
+            <div class="payment-title">Payment Method</div>
+            <!-- <select id="payment-options" name="payment-option" required disabled>
+              <option value="">Select Payment Method</option>
+            </select> -->
+            <div class="checkout-payment-methods" id="checkout-payment-methods">
+              <div class="payment-options active" id="payment-options">
+                Payment Options
+              </div>
+              <div class="select-options"></div>
+            </div>
+            <div id="validationMessage" class="validation-message"></div>
+
+            <button id="checkout-s-btn" class="checkout-s-btn">
+              Place Order
+            </button>
+          </div>
+        </div>
+
+        <div id="overlay" class="overlay"></div>
+        <div id="checkout-btn-popup" class="checkout-btn-popup">
+          <img src="./assets/images/popup-gd-icon.png" alt="check-icon" />
+          <p class="first-p">Your Order has been placed successfully</p>
+          <p class="second-p">Contact Vendor to negotiate delivery options</p>
+          <button id="contact-vendor-btn">Contact Vendor</button>
+          <button id="view-receipt-btn">View Receipt</button>
+
+          <div id="vendor-cont-popup" class="vendor-cont-popup">
+            <div class="cont-info">
+              <p>Vendor Contact Information</p>
+              <img
+                id="vendor-btn-close"
+                src="./assets/images/btn-close.png"
+                alt="btn-close"
+              />
+            </div>
+            <div class="cont-phone">
+              <img src="./assets/images/btn-phone.png" alt="btn-phone" />
+              <p>(+134) 7069625</p>
+            </div>
+            <div class="cont-addr">
+              <img src="./assets/images/loc-icon.png" alt="loc-icon" />
+              <p>ShortStreet Bridgeton, United Kingdom</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="receipt-btn-popup" id="receipt-btn-popup">
+          <img
+            class="receipt-close-btn"
+            src="./assets/images/receipt-close-btn.png"
+            alt="receipt-close-btn"
+          />
+          <img
+            class="trxn-star-icon"
+            src="./assets/images/btn-star-icon.png"
+            alt="btn-star-icon"
+          />
+          <h3>Payment Success</h3>
+          <div>
+            <div class="trxn-hd">
+              <h4>Reference Number</h4>
+              <h4>Date</h4>
+              <h4>Time</h4>
+              <h4>Payment Method</h4>
+              <h4>Amount</h4>
+            </div>
+            <div class="trxn-dt">
+              <span>004561984411</span>
+              <span>April 24, 2024</span>
+              <span>09:32 PM</span>
+              <span>Debit Card</span>
+              <span>$380,000</span>
+            </div>
+          </div>
+
+          <div class="trxn-dn">
+            <div class="trxn-dn-img">
+              <img
+                src="./assets/images/download-icon.png"
+                alt="download-icon"
+              />
+              <img
+                src="./assets/images/download-icon.png"
+                alt="download-icon"
+              />
+            </div>
+            <div class="trxn-dn-format">
+              <p>Download as PDF Receipt</p>
+              <p>Download as Image</p>
+            </div>
+          </div>
+          <img
+            class="trxn-barcode"
+            src="./assets/images/bar-code.png"
+            alt="bar-code"
+          />
+        </div>
+      </div>
+    </section>
+
+    <script src="./assets/index.js"></script>
+  </body>
+</html>

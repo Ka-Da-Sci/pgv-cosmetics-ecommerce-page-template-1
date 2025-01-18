@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop</title>
+    <link
+      rel="icon"
+      href="./assets/images/logo-without-name.svg"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Kumbh+Sans:wght@100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Mukta:wght@200;300;400;500;600;700;800&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/style.css">
+    <link rel="stylesheet" href="./assets/index.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/iconify/2.0.0/iconify.min.js" integrity="sha512-lYMiwcB608+RcqJmP93CMe7b4i9G9QK1RbixsNu4PzMRJMsqr/bUrkXUuFzCNsRUo3IXNUr5hz98lINURv5CNA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/uuid/8.3.2/uuid.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/seedrandom@3.0.5/seedrandom.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/promise-polyfill@8/dist/polyfill.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/whatwg-fetch/3.6.2/fetch.umd.js"></script>
+  </head>
+  <style></style>
+  <body>
+    <section id="header">
+      <div class="header">
+        <a href="./index.html" class="logo"
+          ><img src="./assets/images/logo-with-name.svg" alt="logo"
+        /></a>
+        <nav>
+          <ul class="nav-ul">
+            <li><a class="active" href="./index.html">Home</a></li>
+            <li><a href="./index.html#shopNow">Products</a></li>
+            <li><a href="./contact-us.html">Contact Us</a></li>
+            <li></li>
+          </ul>
+          <div class="site-btn" >
+            <a href="./index.html#shopNow">Shop Now</a>
+          </div>
+        </nav>
+        <div class="cart" id="cart-trolley">
+          <img src="./assets/images/catalog-trolley.svg" alt="">
+          <div class="counter">
+              <p id="num-of-items">0</p>
+          </div>
+      </div>
+        <div class="mobile-menu-toggle">
+          <img
+            class="icon-menu"
+            src="./assets/images/icon-menu.svg"
+            alt="icon-menu"
+          />
+          <img
+            class="icon-close-menu"
+            src="./assets/images/icon-close-menu.svg"
+            alt="icon-close-menu"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="shop">
+      <div class="shop">
+        <div class="shop-ph">
+          <img id="shop-product-image" src="" alt="product photo" />
+        </div>
+
+        <div class="shop-item">
+          <div>
+            <p id="shop-product-title-txt" , class="shop-product-title-txt"></p>
+            <span id="item-collection-type" class="item-collection-type"></span>
+          </div>
+
+          <p id="shop-product-price" class="shop-product-price">
+            <span
+              id="shop-product-price-currency"
+              class="shop-product-price-currency"
+            ></span
+            >
+            <span
+              id="shop-product-price-digit"
+              class="shop-product-price-digit"
+            ></span>
+          </p>
+
+          <div class="counter-color-variants-div">
+            <div class="item-counter">
+              <button id="minus"><span>-</span></button>
+              <input type="number" id="digit" class="digit" name="quantity" min="0" value="1">
+              <!-- <span id="digit">1</span> -->
+              <button id="plus"><span>+</span></button>
+            </div>
+          </div>
+
+          <button id="add-to-cart" class="add-to-cart">
+            Add to cart
+          </button>
+          <button
+            id="go-to-cart"
+            class="go-to-cart"
+            >
+            Go to cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="footer">
+      <footer class="footer">
+        <div class="request-txt">
+          <h1>Request More Information</h1>
+          <p>
+            Wivali LLC is an e-commerce company Lorem ipsum dolor sit amet
+            consectetur
+          </p>
+        </div>
+        <a id="lp-contact-us" href="./contact-us.html"> Contact Us </a>
+        <div class="footer-links">
+          <a href="./index.html" class="logo-footer"
+            ><img src="./assets/images/logo-without-name.svg" alt="logo"
+          /></a>
+          <div class="footer-nav">
+            <a href="./index.html">Home</a>
+            <a href="./error404.html">About</a>
+            <a href="./error404.html">Private Policy</a>
+            <a href="./error404.html">Refund Policy</a>
+            <a href="./faq.html">FAQ</a>
+          </div>
+          <div class="social">
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+        <div class="payment-methods">
+          <h1>Methods of Payments</h1>
+          <div>
+            <img class="paypal" src="./assets/images/paypal.png" alt="paypal" />
+            <img class="stripe" src="./assets/images/stripe.png" alt="stripe" />
+            <img
+              class="paystack"
+              src="./assets/images/paystack.png"
+              alt="paystack"
+            />
+            <img
+              class="flutterwave"
+              src="./assets/images/flutterwave.png"
+              alt="flutterwave"
+            />
+            <!-- <img class="razorpay" src="./assets/images/co-razorpay.png" alt="razorpay"> -->
+          </div>
+        </div>
+      </footer>
+    </section>
+
+  <script defer src="./assets/index.js"></script>
+  <!-- <script defer src="./assets/roughIndex.js"></script> -->
+  </body>
+</html>
+
+
+<!-- <li class="item" id="5c773014-6a27-4593-a2f6-7d6ac6fbdfec">
+  <img class="remove" id="remove" src="./assets/img/remove.png" alt="">
+  <div class="item-image">
+      <img class="product-image" id="product-image" src="./assets/images/frame%2033.png" alt="">
+  </div>
+  <div class="product-name">
+      <h2 class="name">Shear Gloss</h2>
+      <p class="vendor">Women's Collection</p>
+  </div>
+  <div class="quantity-selector">
+      <button class="decrement">
+          <img src="./assets/img/minus.png" alt="">
+      </button>
+      <input type="number" id="quantity" value="" min="1">
+      <button class="increment">
+          <img src="./assets/img/plus.png" alt="">
+      </button>
+  </div>
+  <div class="each-item-price">
+  <p class="unit-price">80.00</p>
+      <p>$<span class="item-total-price">NaN</span></p>
+  </div>
+</li> -->
