@@ -391,7 +391,7 @@ const cartModalProtocol = () => {
   const continueShoppingBtn = document.querySelector(".cart-empty-state a");
   const addToCartBtn = document.querySelector(".add-to-cart");
   const cartItemsCounter = document.getElementById("num-of-items");
-  const cartContainer = document.getElementById("cart");
+  const cartItemsContainer = document.getElementById("cart-items");
   const clearCartBtn = document.getElementById("empty-cart");
   const subtotalPriceElem = document.getElementById("subtotal-price");
   const deliveryFeeElem = document.getElementById("delivery-fee");
@@ -486,7 +486,7 @@ const cartModalProtocol = () => {
       localStorage.setItem("cartItemsIds", JSON.stringify(currentCartItemsIds));
 
       // Append the new list item to the cart
-      cartContainer.appendChild(li);
+      cartItemsContainer.appendChild(li);
 
       // Get references to the increment and decrement buttons in the cart item and the actual item
       const incrementCart = li.querySelector(".increment");
@@ -583,8 +583,8 @@ const cartModalProtocol = () => {
   // Function to empty cart
   const emptyCart = () => {
     // Remove all items from the cart container
-    while (cartContainer.firstChild) {
-      cartContainer.removeChild(cartContainer.firstChild);
+    while (cartItemsContainer.firstChild) {
+      cartItemsContainer.removeChild(cartItemsContainer.firstChild);
     }
 
     // Update cart counter, prices, and empty state
@@ -604,7 +604,7 @@ const cartModalProtocol = () => {
     let updatedCartItemsIds = [];
     const cartItemsQty = {};
     cartItems = [];
-    cartContainer.querySelectorAll(".item").forEach((item) => {
+    cartItemsContainer.querySelectorAll(".item").forEach((item) => {
       const prodImg = `./assets${
         item.querySelector(".item-image img").src.split("assets")[1]
       }`.toString();
@@ -639,7 +639,7 @@ const cartModalProtocol = () => {
       const cartItems = [...storedCartItems];
 
       // Clear current cart items from the UI
-      cartContainer.innerHTML = "";
+      cartItemsContainer.innerHTML = "";
 
       // Rebuild the cart UI based on stored data
       cartItems.forEach((cartItem) => {
@@ -679,7 +679,7 @@ const cartModalProtocol = () => {
                 `;
 
         // Append the new list item to the cart
-        cartContainer.appendChild(li);
+        cartItemsContainer.appendChild(li);
 
         // Get references to the increment and decrement buttons in the cart item and the actual item
         const incrementCart = li.querySelector(".increment");
@@ -737,14 +737,14 @@ const cartModalProtocol = () => {
   };
   // Function to update the cart items counter
   const updateCartCounter = () => {
-    const numberOfItems = cartContainer.children.length;
+    const numberOfItems = cartItemsContainer.children.length;
     cartItemsCounter.textContent = numberOfItems;
   };
 
   // Function to update cart prices
   const updateCartPrices = () => {
     let subtotal = 0;
-    const cartItems = cartContainer.querySelectorAll(".item");
+    const cartItems = cartItemsContainer.querySelectorAll(".item");
     cartItems.forEach((item) => {
       const itemTotalPrice = parseFloat(
         item.querySelector(".item-total-price").textContent

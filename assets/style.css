@@ -72,7 +72,7 @@ body #modal {
   width: 100%;
 }
 
-.item .quantity-selector button {
+.product-details .cart .item .quantity-selector button {
   background: #888;
   border: none;
   outline: none;
@@ -87,12 +87,12 @@ body #modal {
   justify-content: center;
 }
 
-.item .quantity-selector button img {
+.product-details .cart .item .quantity-selector button img {
   width: 7px;
   /* aspect-ratio: 1/1; */
 }
 
-.item .quantity-selector input {
+.product-details .cart .item .quantity-selector input {
   appearance: none;
   border: none;
   outline: none;
@@ -204,7 +204,7 @@ body #modal {
   display: flex;
   gap: 1rem;
   justify-content: space-between;
-  overflow-y: scroll;
+  overflow-y: auto;
   overflow-x: hidden;
   height: 95%;
   /* Firefox */
@@ -290,9 +290,9 @@ body #modal {
 
 .product-details .cart {
   display: flex;
+  width: 100%;
   flex-direction: column;
   gap: 1rem;
-  align-items: center;
 }
 .product-details .cart .heading {
   display: flex;
@@ -330,14 +330,15 @@ body #modal {
   flex-direction: column;
   gap: 0.3rem;
   width: 100%;
+  /* min-width: max-content; */
   height: 160px;
-  overflow: scroll;
+  overflow: auto;
   scrollbar-width: thin;
   scrollbar-color: #888 #ffffff;
   padding-right: 0.5rem;
 }
 
-.product-details .cart .cart-items::-webkit-scrollbar {
+/* .product-details .cart .cart-items::-webkit-scrollbar {
   width: 3px;
   background: #afafaf;
   border-radius: 5px;
@@ -346,7 +347,7 @@ body #modal {
 .product-details .cart .cart-items::-webkit-scrollbar-thumb {
   border-radius: 5px;
   background: #888;
-}
+} */
 
 .product-details .cart .cart-items .item {
   display: flex;
@@ -370,23 +371,32 @@ body #modal {
 .product-details .cart .item .item-image {
   width: 2rem;
   display: flex;
+  flex: 1 0 auto;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  max-width: 2rem;
+  max-height: 2rem;
   gap: 0.5rem;
 }
 
 .product-details .cart .item .product-image {
+  /* width: auto;
+  height: auto; */
   width: 100%;
+  height: 100%;
 }
 
 .product-details .cart .item .product-name {
   text-align: left;
-  flex: 0 0 30%;
+  /* flex: 0 0 30%; */
 }
 
 .product-details .cart .item .name {
   font-size: 0.7rem;
   font-weight: 500;
   font-family: "Kumbh Sans";
-  width: 80px;
+  width: 100px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -404,17 +414,18 @@ body #modal {
 .product-details .cart .each-item-price {
   flex: 0 0 20%;
   display: flex;
-  justify-content: end;
+  justify-content: start;
   font-size: 0.7rem;
   font-weight: 500;
 }
 .product-details .cart .item .quantity-selector {
   display: flex;
+  flex: 0 0 100px;
   border: solid 1px #888;
   padding: 0 0.3rem;
   align-items: center;
+  justify-content: space-between;
   border-radius: 1rem;
-  height: 1.2rem;
 }
 
 .product-details .details {
@@ -786,11 +797,12 @@ body #modal {
   }
 
   .product-details .cart .item .name {
-    width: 100%;
+    /* width: 100%; */
+    /* width: 100px; */
     text-align: left;
   }
 
-  .quantity-selector button {
+  .product-details .cart .item .quantity-selector button {
     background: #888;
     border: none;
     outline: none;
@@ -803,8 +815,8 @@ body #modal {
     justify-content: center;
   }
 
-  .quantity-selector button img {
-    width: 50%;
+  .product-details .cart .item .quantity-selector button img {
+    width: 12px;
   }
 
   .add-code button {
@@ -868,9 +880,9 @@ body #modal {
     font-size: 9px;
   }
 
-  .product-details .cart .item .name {
+  /* .product-details .cart .item .name {
     width: 80px;
-  }
+  } */
 }
 
 /* Modal styles */
@@ -1187,10 +1199,10 @@ body #modal {
     align-items: center;
   }
 
-  .product-details .cart .cart-items{
+  /* .product-details .cart .cart-items{
     width: 500px;
     overflow-x: scroll;
-  }
+  } */
 
   .product-details .coupon p{
     text-align: center;
